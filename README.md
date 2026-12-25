@@ -1,4 +1,4 @@
-**Ishita Sehgal**
+## Ishita Sehgal
 
 **Computational biology - single-cell transcriptomics, molecular docking and simulation.**
 
